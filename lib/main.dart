@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutterui/Footbal-Live-Score-App/screens/main_screen.dart';
+import 'package:flutterui/School-Management-App/screen/school_main_screen.dart';
 
 void main() {
   runApp(MyApp());
@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: AppMainScreen(),
+      home: SchoolManagementScreen(),
     );
   }
 }
